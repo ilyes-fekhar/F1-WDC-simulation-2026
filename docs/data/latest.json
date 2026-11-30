@@ -1,5 +1,5 @@
 {
- "after_round": 21,
+ "after_round": 22,
  "alive": [
   "antonelli"
  ],
@@ -9,193 +9,186 @@
    "decided_by": 1.0,
    "decided_here": 1.0,
    "leader_clinched_by": 1.0,
-   "name": "Qatar",
-   "round": 22
-  },
-  {
-   "decided_by": 1.0,
-   "decided_here": 0.0,
-   "leader_clinched_by": 1.0,
    "name": "Abu Dhabi",
    "round": 23
   }
  ],
  "decided_now": true,
- "generated_at": "2026-11-22T11:26:19Z",
+ "generated_at": "2026-11-30T00:17:49Z",
  "leader": "antonelli",
- "max_remaining": 50,
- "median_clinch_round": 22,
+ "max_remaining": 25,
+ "median_clinch_round": 23,
  "model": {
-  "data_hash": "bcd589ab5742",
+  "data_hash": "17d219befd3c",
   "dnf_prior": 10.0,
   "drift_sd": 0.15,
-  "git": "cdd3506",
+  "git": "ad1b337",
   "halflife": 6.0,
   "k_driver": 2.0,
-  "seed": 202621,
+  "seed": 202622,
   "sims": 50000,
   "version": "rungA-1"
  },
  "next_race": {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "drivers": [
    {
-    "driver": "max_verstappen",
-    "exp_points": 15.51,
-    "p_podium": 0.6483,
-    "p_points": 0.8462,
-    "p_win": 0.3305
+    "driver": "antonelli",
+    "exp_points": 15.83,
+    "p_podium": 0.661,
+    "p_points": 0.887,
+    "p_win": 0.3138
    },
    {
-    "driver": "antonelli",
-    "exp_points": 14.99,
-    "p_podium": 0.6152,
-    "p_points": 0.8827,
-    "p_win": 0.2656
+    "driver": "max_verstappen",
+    "exp_points": 14.91,
+    "p_podium": 0.6181,
+    "p_points": 0.8518,
+    "p_win": 0.2811
    },
    {
     "driver": "russell",
-    "exp_points": 11.06,
-    "p_podium": 0.3725,
-    "p_points": 0.865,
-    "p_win": 0.0927
+    "exp_points": 11.69,
+    "p_podium": 0.4106,
+    "p_points": 0.8773,
+    "p_win": 0.1098
    },
    {
     "driver": "norris",
-    "exp_points": 10.63,
-    "p_podium": 0.3635,
-    "p_points": 0.8085,
-    "p_win": 0.1024
+    "exp_points": 10.53,
+    "p_podium": 0.3472,
+    "p_points": 0.8183,
+    "p_win": 0.1013
    },
    {
     "driver": "leclerc",
-    "exp_points": 10.54,
-    "p_podium": 0.3363,
-    "p_points": 0.8578,
-    "p_win": 0.0825
+    "exp_points": 10.18,
+    "p_podium": 0.3095,
+    "p_points": 0.8585,
+    "p_win": 0.0762
    },
    {
     "driver": "hamilton",
-    "exp_points": 10.13,
-    "p_podium": 0.3107,
-    "p_points": 0.8538,
-    "p_win": 0.0754
+    "exp_points": 9.86,
+    "p_podium": 0.2874,
+    "p_points": 0.8585,
+    "p_win": 0.0656
    },
    {
     "driver": "piastri",
-    "exp_points": 6.74,
-    "p_podium": 0.1427,
-    "p_points": 0.7515,
-    "p_win": 0.0245
+    "exp_points": 7.48,
+    "p_podium": 0.1741,
+    "p_points": 0.7795,
+    "p_win": 0.0305
    },
    {
     "driver": "hadjar",
-    "exp_points": 6.14,
-    "p_podium": 0.1128,
-    "p_points": 0.7413,
-    "p_win": 0.0181
+    "exp_points": 5.98,
+    "p_podium": 0.1065,
+    "p_points": 0.743,
+    "p_win": 0.0143
    },
    {
     "driver": "lawson",
-    "exp_points": 3.13,
-    "p_podium": 0.0283,
-    "p_points": 0.5693,
-    "p_win": 0.0026
+    "exp_points": 3.06,
+    "p_podium": 0.0286,
+    "p_points": 0.5663,
+    "p_win": 0.0031
    },
    {
     "driver": "arvid_lindblad",
-    "exp_points": 2.5,
-    "p_podium": 0.0177,
-    "p_points": 0.5017,
-    "p_win": 0.0015
+    "exp_points": 2.51,
+    "p_podium": 0.0182,
+    "p_points": 0.5062,
+    "p_win": 0.0014
    },
    {
     "driver": "hulkenberg",
-    "exp_points": 2.1,
-    "p_podium": 0.0149,
-    "p_points": 0.4385,
-    "p_win": 0.0009
+    "exp_points": 1.94,
+    "p_podium": 0.0104,
+    "p_points": 0.4259,
+    "p_win": 0.0008
    },
    {
     "driver": "colapinto",
-    "exp_points": 2.0,
-    "p_podium": 0.014,
-    "p_points": 0.4267,
-    "p_win": 0.0012
+    "exp_points": 1.79,
+    "p_podium": 0.0092,
+    "p_points": 0.4095,
+    "p_win": 0.0007
    },
    {
     "driver": "gasly",
-    "exp_points": 1.94,
-    "p_podium": 0.0123,
-    "p_points": 0.4191,
-    "p_win": 0.0013
+    "exp_points": 1.67,
+    "p_podium": 0.0083,
+    "p_points": 0.388,
+    "p_win": 0.0008
    },
    {
     "driver": "bortoleto",
-    "exp_points": 1.17,
-    "p_podium": 0.0056,
-    "p_points": 0.296,
+    "exp_points": 1.28,
+    "p_podium": 0.0057,
+    "p_points": 0.3212,
     "p_win": 0.0004
    },
    {
     "driver": "bearman",
-    "exp_points": 0.82,
-    "p_podium": 0.0026,
-    "p_points": 0.2288,
-    "p_win": 0.0002
+    "exp_points": 0.9,
+    "p_podium": 0.0027,
+    "p_points": 0.2501,
+    "p_win": 0.0001
    },
    {
     "driver": "albon",
-    "exp_points": 0.52,
-    "p_podium": 0.001,
-    "p_points": 0.1545,
+    "exp_points": 0.41,
+    "p_podium": 0.0009,
+    "p_points": 0.1259,
     "p_win": 0.0001
    },
    {
     "driver": "sainz",
     "exp_points": 0.35,
     "p_podium": 0.0004,
-    "p_points": 0.1121,
+    "p_points": 0.1124,
     "p_win": 0.0
    },
    {
     "driver": "rafael_camara",
-    "exp_points": 0.33,
-    "p_podium": 0.0007,
-    "p_points": 0.1076,
-    "p_win": 0.0001
+    "exp_points": 0.28,
+    "p_podium": 0.0003,
+    "p_points": 0.0988,
+    "p_win": 0.0
    },
    {
     "driver": "alonso",
-    "exp_points": 0.21,
-    "p_podium": 0.0003,
-    "p_points": 0.0702,
+    "exp_points": 0.19,
+    "p_podium": 0.0006,
+    "p_points": 0.0631,
     "p_win": 0.0
    },
    {
     "driver": "stroll",
-    "exp_points": 0.16,
-    "p_podium": 0.0001,
-    "p_points": 0.0549,
-    "p_win": 0.0
+    "exp_points": 0.13,
+    "p_podium": 0.0002,
+    "p_points": 0.0464,
+    "p_win": 0.0001
    },
    {
     "driver": "perez",
     "exp_points": 0.02,
-    "p_podium": 0.0,
-    "p_points": 0.009,
+    "p_podium": 0.0001,
+    "p_points": 0.0091,
     "p_win": 0.0
    },
    {
     "driver": "bottas",
     "exp_points": 0.01,
     "p_podium": 0.0,
-    "p_points": 0.0045,
+    "p_points": 0.003,
     "p_win": 0.0
    }
   ],
-  "name": "Qatar",
-  "round": 22,
+  "name": "Abu Dhabi",
+  "round": 23,
   "sprint": false
  },
  "p_comeback": 0.0,
@@ -204,152 +197,146 @@
   "antonelli": 1.0
  },
  "race": {
-  "date": "2026-11-22",
-  "name": "Las Vegas",
-  "round": 21,
+  "date": "2026-11-29",
+  "name": "Qatar",
+  "round": 22,
   "sprint": false
  },
  "ratings": [
   {
+   "driver": "antonelli",
+   "p_dnf": 0.11,
+   "skill": 1.243,
+   "team": "mercedes"
+  },
+  {
    "driver": "max_verstappen",
-   "p_dnf": 0.154,
-   "skill": 1.275,
+   "p_dnf": 0.147,
+   "skill": 1.22,
    "team": "red_bull"
   },
   {
-   "driver": "antonelli",
-   "p_dnf": 0.115,
-   "skill": 1.167,
+   "driver": "russell",
+   "p_dnf": 0.11,
+   "skill": 0.885,
    "team": "mercedes"
   },
   {
    "driver": "norris",
-   "p_dnf": 0.173,
-   "skill": 0.852,
+   "p_dnf": 0.166,
+   "skill": 0.834,
    "team": "mclaren"
   },
   {
-   "driver": "russell",
-   "p_dnf": 0.115,
-   "skill": 0.813,
-   "team": "mercedes"
-  },
-  {
    "driver": "leclerc",
-   "p_dnf": 0.115,
-   "skill": 0.779,
+   "p_dnf": 0.11,
+   "skill": 0.735,
    "team": "ferrari"
   },
   {
    "driver": "hamilton",
-   "p_dnf": 0.115,
-   "skill": 0.736,
+   "p_dnf": 0.11,
+   "skill": 0.713,
    "team": "ferrari"
   },
   {
    "driver": "piastri",
-   "p_dnf": 0.173,
-   "skill": 0.459,
+   "p_dnf": 0.166,
+   "skill": 0.535,
    "team": "mclaren"
   },
   {
    "driver": "hadjar",
-   "p_dnf": 0.154,
-   "skill": 0.364,
+   "p_dnf": 0.147,
+   "skill": 0.362,
    "team": "red_bull"
   },
   {
    "driver": "lawson",
-   "p_dnf": 0.115,
-   "skill": -0.051,
+   "p_dnf": 0.129,
+   "skill": -0.027,
    "team": "rb"
   },
   {
    "driver": "arvid_lindblad",
-   "p_dnf": 0.115,
-   "skill": -0.146,
+   "p_dnf": 0.129,
+   "skill": -0.12,
    "team": "rb"
   },
   {
    "driver": "hulkenberg",
-   "p_dnf": 0.154,
-   "skill": -0.217,
+   "p_dnf": 0.147,
+   "skill": -0.222,
    "team": "audi"
   },
   {
    "driver": "colapinto",
-   "p_dnf": 0.134,
-   "skill": -0.236,
+   "p_dnf": 0.129,
+   "skill": -0.258,
    "team": "alpine"
   },
   {
    "driver": "gasly",
-   "p_dnf": 0.134,
-   "skill": -0.241,
+   "p_dnf": 0.129,
+   "skill": -0.279,
    "team": "alpine"
   },
   {
    "driver": "bortoleto",
-   "p_dnf": 0.154,
-   "skill": -0.429,
+   "p_dnf": 0.147,
+   "skill": -0.378,
    "team": "audi"
   },
   {
    "driver": "bearman",
-   "p_dnf": 0.173,
-   "skill": -0.54,
+   "p_dnf": 0.166,
+   "skill": -0.493,
    "team": "haas"
   },
   {
    "driver": "albon",
-   "p_dnf": 0.25,
-   "skill": -0.674,
+   "p_dnf": 0.24,
+   "skill": -0.734,
    "team": "williams"
   },
   {
    "driver": "sainz",
-   "p_dnf": 0.25,
-   "skill": -0.772,
+   "p_dnf": 0.24,
+   "skill": -0.754,
    "team": "williams"
   },
   {
    "driver": "rafael_camara",
-   "p_dnf": 0.173,
-   "skill": -0.82,
+   "p_dnf": 0.166,
+   "skill": -0.838,
    "team": "haas"
   },
   {
    "driver": "alonso",
-   "p_dnf": 0.442,
-   "skill": -0.839,
+   "p_dnf": 0.462,
+   "skill": -0.841,
    "team": "aston_martin"
   },
   {
    "driver": "stroll",
-   "p_dnf": 0.442,
-   "skill": -0.917,
+   "p_dnf": 0.462,
+   "skill": -0.915,
    "team": "aston_martin"
   },
   {
    "driver": "perez",
-   "p_dnf": 0.365,
-   "skill": -1.416,
+   "p_dnf": 0.351,
+   "skill": -1.401,
    "team": "cadillac"
   },
   {
    "driver": "bottas",
-   "p_dnf": 0.365,
-   "skill": -1.593,
+   "p_dnf": 0.351,
+   "skill": -1.635,
    "team": "cadillac"
   }
  ],
  "rounds_left": [
-  {
-   "date": "2026-11-29",
-   "name": "Qatar",
-   "round": 22,
-   "sprint": false
-  },
   {
    "date": "2026-12-06",
    "name": "Abu Dhabi",
@@ -361,39 +348,39 @@
  "standings": [
   {
    "driver": "antonelli",
-   "points": 402.0
+   "points": 427.0
   },
   {
    "driver": "max_verstappen",
-   "points": 304.0
-  },
-  {
-   "driver": "hamilton",
-   "points": 267.0
-  },
-  {
-   "driver": "norris",
-   "points": 264.0
+   "points": 316.0
   },
   {
    "driver": "russell",
-   "points": 264.0
+   "points": 282.0
+  },
+  {
+   "driver": "hamilton",
+   "points": 275.0
+  },
+  {
+   "driver": "norris",
+   "points": 274.0
   },
   {
    "driver": "leclerc",
-   "points": 250.0
+   "points": 256.0
   },
   {
    "driver": "piastri",
-   "points": 167.0
+   "points": 182.0
   },
   {
    "driver": "hadjar",
-   "points": 122.0
+   "points": 126.0
   },
   {
    "driver": "lawson",
-   "points": 89.0
+   "points": 91.0
   },
   {
    "driver": "gasly",
