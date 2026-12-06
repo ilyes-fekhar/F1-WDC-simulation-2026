@@ -512,6 +512,38 @@
    "win_logloss_model": 0.09802,
    "win_logloss_uniform": 0.18491,
    "winner": "antonelli"
+  },
+  {
+   "favourite": "antonelli",
+   "live": true,
+   "n_drivers": 22,
+   "name": "Abu Dhabi",
+   "p_favourite": 0.3138,
+   "podium_actual": [
+    "max_verstappen",
+    "piastri",
+    "antonelli"
+   ],
+   "podium_brier_model": 0.06469,
+   "podium_brier_uniform": 0.11777,
+   "podium_hits": 2,
+   "podium_logloss_model": 0.20504,
+   "podium_logloss_uniform": 0.39831,
+   "podium_pred": [
+    "antonelli",
+    "max_verstappen",
+    "russell"
+   ],
+   "points_brier_model": 0.10218,
+   "points_brier_uniform": 0.24793,
+   "points_logloss_model": 0.3313,
+   "points_logloss_uniform": 0.68901,
+   "round": 23,
+   "win_brier_model": 0.02949,
+   "win_brier_uniform": 0.04339,
+   "win_logloss_model": 0.09444,
+   "win_logloss_uniform": 0.18491,
+   "winner": "max_verstappen"
   }
  ],
  "season": 2026,
@@ -9154,6 +9186,221 @@
     {
      "driver": "gasly",
      "points": 52.0
+    }
+   ],
+   "undecided_tie": 0.0
+  },
+  {
+   "after_round": 23,
+   "alive": [
+    "antonelli"
+   ],
+   "backfilled": false,
+   "clinch": [],
+   "decided_now": true,
+   "generated_at": "2026-12-06T20:32:14Z",
+   "leader": "antonelli",
+   "max_remaining": 0,
+   "median_clinch_round": null,
+   "model": {
+    "data_hash": "cbdbf3bb7872",
+    "dnf_prior": 10.0,
+    "drift_sd": 0.15,
+    "git": "c35d0e1",
+    "halflife": 6.0,
+    "k_driver": 2.0,
+    "seed": 202623,
+    "sims": 50000,
+    "version": "rungA-1"
+   },
+   "next_race": null,
+   "p_comeback": 0.0,
+   "p_leader": 1.0,
+   "p_title": {
+    "antonelli": 1.0
+   },
+   "race": {
+    "date": "2026-12-06",
+    "name": "Abu Dhabi",
+    "round": 23,
+    "sprint": false
+   },
+   "ratings": [
+    {
+     "driver": "max_verstappen",
+     "p_dnf": 0.142,
+     "skill": 1.279,
+     "team": "red_bull"
+    },
+    {
+     "driver": "antonelli",
+     "p_dnf": 0.106,
+     "skill": 1.222,
+     "team": "mercedes"
+    },
+    {
+     "driver": "russell",
+     "p_dnf": 0.106,
+     "skill": 0.868,
+     "team": "mercedes"
+    },
+    {
+     "driver": "norris",
+     "p_dnf": 0.16,
+     "skill": 0.842,
+     "team": "mclaren"
+    },
+    {
+     "driver": "leclerc",
+     "p_dnf": 0.106,
+     "skill": 0.697,
+     "team": "ferrari"
+    },
+    {
+     "driver": "hamilton",
+     "p_dnf": 0.106,
+     "skill": 0.693,
+     "team": "ferrari"
+    },
+    {
+     "driver": "piastri",
+     "p_dnf": 0.16,
+     "skill": 0.633,
+     "team": "mclaren"
+    },
+    {
+     "driver": "hadjar",
+     "p_dnf": 0.142,
+     "skill": 0.363,
+     "team": "red_bull"
+    },
+    {
+     "driver": "lawson",
+     "p_dnf": 0.142,
+     "skill": -0.069,
+     "team": "rb"
+    },
+    {
+     "driver": "arvid_lindblad",
+     "p_dnf": 0.142,
+     "skill": -0.158,
+     "team": "rb"
+    },
+    {
+     "driver": "hulkenberg",
+     "p_dnf": 0.16,
+     "skill": -0.22,
+     "team": "audi"
+    },
+    {
+     "driver": "gasly",
+     "p_dnf": 0.124,
+     "skill": -0.23,
+     "team": "alpine"
+    },
+    {
+     "driver": "colapinto",
+     "p_dnf": 0.124,
+     "skill": -0.241,
+     "team": "alpine"
+    },
+    {
+     "driver": "bortoleto",
+     "p_dnf": 0.16,
+     "skill": -0.371,
+     "team": "audi"
+    },
+    {
+     "driver": "bearman",
+     "p_dnf": 0.16,
+     "skill": -0.438,
+     "team": "haas"
+    },
+    {
+     "driver": "sainz",
+     "p_dnf": 0.231,
+     "skill": -0.722,
+     "team": "williams"
+    },
+    {
+     "driver": "albon",
+     "p_dnf": 0.231,
+     "skill": -0.784,
+     "team": "williams"
+    },
+    {
+     "driver": "rafael_camara",
+     "p_dnf": 0.16,
+     "skill": -0.822,
+     "team": "haas"
+    },
+    {
+     "driver": "alonso",
+     "p_dnf": 0.445,
+     "skill": -0.839,
+     "team": "aston_martin"
+    },
+    {
+     "driver": "stroll",
+     "p_dnf": 0.445,
+     "skill": -1.001,
+     "team": "aston_martin"
+    },
+    {
+     "driver": "perez",
+     "p_dnf": 0.356,
+     "skill": -1.447,
+     "team": "cadillac"
+    },
+    {
+     "driver": "bottas",
+     "p_dnf": 0.356,
+     "skill": -1.669,
+     "team": "cadillac"
+    }
+   ],
+   "rounds_left": [],
+   "season": 2026,
+   "standings": [
+    {
+     "driver": "antonelli",
+     "points": 442.0
+    },
+    {
+     "driver": "max_verstappen",
+     "points": 341.0
+    },
+    {
+     "driver": "russell",
+     "points": 292.0
+    },
+    {
+     "driver": "norris",
+     "points": 286.0
+    },
+    {
+     "driver": "hamilton",
+     "points": 283.0
+    },
+    {
+     "driver": "leclerc",
+     "points": 262.0
+    },
+    {
+     "driver": "piastri",
+     "points": 200.0
+    },
+    {
+     "driver": "hadjar",
+     "points": 130.0
+    },
+    {
+     "driver": "lawson",
+     "points": 91.0
+    },
+    {
+     "driver": "gasly",
+     "points": 54.0
     }
    ],
    "undecided_tie": 0.0
